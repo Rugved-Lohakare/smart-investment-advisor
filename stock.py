@@ -238,9 +238,9 @@ def predict_pipeline():
     # 5. Final score and recommendation
     final_score = 0.5 * trend_score + 0.5 * sentiment_score
 
-    if final_score > 0.60:
+    if final_score > 0.50:
         recommendation = "BUY"
-    elif final_score < 0.54:
+    elif final_score < 0.48:
         recommendation = "SELL"
     else:
         recommendation = "HOLD"
